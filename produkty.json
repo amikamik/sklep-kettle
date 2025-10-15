@@ -1,0 +1,42 @@
+[
+  {
+    "id": "produkt-1",
+    "nazwa": "Hantla MASTER winyl 2 kg Kettlebell",
+    "cena": "46 zł",
+    "opis": "Hantla winylowa Kettlebell to niezwykle wielofunkcyjny przyrząd treningowy, wyposażony w trójkątny uchwyt. Wykonana jest z wysokiej jakości materiału winylowego z cementowym wypełnieniem. Wysoka jakość i solidna rączka hantli zapewnia komfortowy trening",
+    "link_stripe": "https://buy.stripe.com/bJefZj0IUf7t0kfdHP4ko1a",
+    "zdjecia": [
+      "produkty/produkt-1/images/zdjecie1.jpeg"
+    ]
+  },
+  {
+    "id": "produkt-2",
+    "nazwa": "Hantla MASTER winyl 4 kg Kettlebell",
+    "cena": "61 zł",
+    "opis": "Wielofunkcyjny przyrząd treningowy z trójkątnym uchwytem, wykonany z wysokiej jakości winylu z cementowym wypełnieniem. Angażuje całe ciało, idealny dla użytkowników na każdym poziomie zaawansowania. Specyfikacja: Waga - 4 kg, Materiał - winyl i cement, Wymiary opakowania - 17 x 17 x 25 cm.",
+    "link_stripe": "https://buy.stripe.com/aFaaEZcrC5wT1ojdHP4ko1b",
+    "zdjecia": [
+      "produkty/produkt-2/images/zdjecie1.jpg"
+    ]
+  },
+    {
+    "id": "produkt-3",
+    "nazwa": "Hantla MASTER winyl 6 kg Kettlebell",
+    "cena": "71 zł",
+    "opis": "Wielofunkcyjny przyrząd treningowy z trójkątnym uchwytem, wykonany z wysokiej jakości winylu z cementowym wypełnieniem. Angażuje całe ciało, idealny dla wszystkich grup wiekowych. Specyfikacja: Waga - 6 kg, Materiał - winyl i cement, Wymiary opakowania - 17 x 17 x 25 cm.",
+    "link_stripe": "https://buy.stripe.com/14AfZj0IU9N92sn6fn4ko1c",
+    "zdjecia": [
+      "produkty/produkt-3/images/zdjecie1.jpg"
+    ]
+  },
+    {
+    "id": "produkt-4",
+    "nazwa": "Hantla MASTER winyl 8 kg Kettlebell",
+    "cena": "81 zł",
+    "opis": "Wielofunkcyjny przyrząd treningowy z trójkątnym uchwytem, wykonany z wysokiej jakości winylu z cementowym wypełnieniem. Angażuje całe ciało, idealny dla wszystkich grup wiekowych. Specyfikacja: Waga - 8 kg, Materiał - winyl i cement, Wymiary opakowania - 18 x 18 x 27 cm.",
+    "link_stripe": "https://buy.stripe.com/00w14p77i6AX0kfgU14ko1d",
+    "zdjecia": [
+      "produkty/produkt-4/images/zdjecie1.jpg"
+    ]
+  }
+]
